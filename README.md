@@ -46,7 +46,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     
     
     if __name__ == '__main__':
-        application=ApplicationBuilder().token('8367197306:AAGdjIu6DFqC1q4SQ32PHCk5tLuqxrFqcAY').build()
+        application=ApplicationBuilder().token('').build()
         start_handler = CommandHandler('start', start)
         application.add_handler(start_handler)
         start_handler = CommandHandler('test', test)
